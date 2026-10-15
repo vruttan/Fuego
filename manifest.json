@@ -1,6 +1,6 @@
 {
-  "name": "Darts Double Elimination Tournament",
-  "short_name": "Darts",
+  "name": "Señor Crocs Dart Tournament",
+  "short_name": "Señor Crocs",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

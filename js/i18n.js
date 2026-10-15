@@ -3,7 +3,7 @@
 // tournament-state blob in state.js) so it survives "Start New Tournament"
 // and any future schema bump.
 
-const LANG_KEY = "darts-tournament-lang";
+const LANG_KEY = "senor-crocs-tournament-lang";
 
 const STRINGS = {
   en: {

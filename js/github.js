@@ -7,10 +7,10 @@
 // they aren't secret, so hardcoding them means anyone setting this up on a
 // new device only ever has to supply the (secret, never-hardcoded) token.
 
-const CONFIG_KEY = "darts-tournament-github-config";
+const CONFIG_KEY = "senor-crocs-tournament-github-config";
 const DEFAULT_OWNER = "vruttan";
 const DEFAULT_REPO = "Darts_Results";
-const DEFAULT_PATH_PREFIX = "results";
+const DEFAULT_PATH_PREFIX = "senor-crocs";
 const API_VERSION = "2022-11-28";
 
 export function loadConfig() {

@@ -5,7 +5,7 @@
 // device-level setting, not tournament data — it should survive "Start New
 // Tournament" and stay put until someone deliberately flips it.
 
-const UNREGISTERED_KEY = "darts-tournament-unregistered";
+const UNREGISTERED_KEY = "senor-crocs-tournament-unregistered";
 
 let unregistered = localStorage.getItem(UNREGISTERED_KEY) === "true";
 
