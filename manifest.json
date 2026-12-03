@@ -1,6 +1,6 @@
 {
   "name": "Fuego d'Mar Darts Tournament",
-  "short_name": "Fuego d'Mar",
+  "short_name": "Fuego d'Mar Darts",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
