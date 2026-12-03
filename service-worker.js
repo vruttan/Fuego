@@ -4,7 +4,7 @@
 //
 // Bump CACHE_NAME on every deploy to bust old caches (no build tooling here
 // to content-hash filenames).
-const CACHE_NAME = "fuego-dmar-v3";
+const CACHE_NAME = "fuego-dmar-v4";
 
 const ASSETS = [
   "./",
