@@ -12,7 +12,7 @@ globalThis.localStorage = {
 
 const { createInitialState, save, load, BACKUP_KEY } = await import("../js/state.js");
 
-const STORAGE_KEY = "senor-crocs-tournament-state";
+const STORAGE_KEY = "fuego-dmar-tournament-state";
 
 let passCount = 0;
 let failures = [];

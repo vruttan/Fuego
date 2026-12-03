@@ -6,7 +6,7 @@
 import { generateBracket } from "./bracket.js";
 import { assignBoards } from "./boards.js";
 
-const STORAGE_KEY = "senor-crocs-tournament-state";
+const STORAGE_KEY = "fuego-dmar-tournament-state";
 const SCHEMA_VERSION = 2;
 
 export function createInitialState() {
